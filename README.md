@@ -9,7 +9,7 @@
 - **选择性导入** · 勾选要写入的笔记，核对内容、牌组和笔记类型。
 - **双向同步** · 回到原文定位来源，遇到冲突时对照上次同步版本。
 
-[使用教程与语法](docs/Home.md) · [反馈问题](https://github.com/jrz0213/AnkiMarkdownSync/issues)
+[使用教程与语法](https://github.com/jrz0213/AnkiMarkdownSync/wiki) · [反馈问题](https://github.com/jrz0213/AnkiMarkdownSync/issues)
 
 ## 开发
 
@@ -19,3 +19,4 @@
 运行依赖 Anki 自带的 Python-Markdown、Beautiful Soup 与 requests。
 内置 markdownify 1.2.3 和 six 1.17.0，许可见 `src/_vendor/licenses`。
 此项目按 MIT 许可发布，第三方组件遵循各自许可。
+
