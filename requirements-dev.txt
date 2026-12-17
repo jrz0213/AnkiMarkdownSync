@@ -1,0 +1,4 @@
+anki==26.9.3
+PyQt6==6.12.0
+Markdown==3.10.3
+beautifulsoup4==4.15.0
